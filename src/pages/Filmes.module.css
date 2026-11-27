@@ -1,0 +1,9 @@
+.filmes {
+  padding: 32px;
+}
+
+.lista {
+  display: flex;
+  gap: 24px;
+  flex-wrap: wrap;
+}
